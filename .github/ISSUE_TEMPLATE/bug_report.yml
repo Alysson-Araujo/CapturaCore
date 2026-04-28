@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a bug to help us improve CapturaCore
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descricao do problema
+      description: O que aconteceu e o que voce esperava que acontecesse?
+      placeholder: Descreva o problema com detalhes...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Abra...
+        2. Clique em...
+        3. Veja o erro...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Versao do projeto
+      placeholder: ex. main (commit abc123)
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ambiente
+      placeholder: "Windows 11, GPU, versao do Qt, etc."
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs relevantes
+      description: Paste relevant log excerpts from `%APPDATA%/CapturaCore/logs/` if available.
+      render: shell

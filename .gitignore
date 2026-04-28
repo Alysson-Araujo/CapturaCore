@@ -1,0 +1,68 @@
+# Build artifacts
+/build/
+/cmake-build-*/
+/out/
+/dist/
+/bin/
+/lib/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Testing/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# Compiled binaries and intermediate files
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.tlog
+*.recipe
+*.lastbuildstate
+
+# Qt generated files
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.qm
+*.qrc.depends
+.qmake.stash
+
+# Logs / runtime files
+logs/
+*.log
+
+# Local configuration
+settings.json
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup / temp files
+*~
+*.bak
+*.swp
+*.tmp

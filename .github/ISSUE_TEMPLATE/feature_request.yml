@@ -1,0 +1,32 @@
+name: Feature request
+description: Sugira uma melhoria ou nova funcionalidade
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema a resolver
+      description: Qual dor atual essa funcionalidade resolve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solucao proposta
+      description: Como voce imagina essa funcionalidade?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Outras abordagens que voce pensou.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto adicional
+      description: Links, exemplos, mockups, etc.
