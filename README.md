@@ -1,6 +1,6 @@
 # CapturaCore - Professional Video Capture System
 
-## 📋 Index
+## Index
 
 - [Overview](#overview)
 - [Key Features](#key-features)
@@ -12,7 +12,7 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 **CapturaCore** is professional video capture software written in C++20 for Windows, designed to capture video from DirectShow devices (webcams, capture cards, game consoles) and render it in high quality using Direct3D 11.
 
@@ -26,21 +26,21 @@
 
 ---
 
-## ✨ Main Features
+## Main Features
 
-### 🎥 Video Capture
+### Video Capture
 - **DirectShow Pipeline**: Native Windows capture
 - **Automatic Format Selection**: Automatically chooses the best resolution/FPS
 - **Multi-Device Support**: Webcams, HDMI capture cards, capture cards
 - **Auto Detect**: Enumerates and detects connected devices
 
-### 🖥️ Rendering
+### Rendering
 - **Direct3D 11**: GPU-accelerated rendering
 - **Automatic GPU Selection**: Detects and uses the dedicated GPU (more VRAM)
 - **16x Anisotropic Filter**: Maximum texture quality
 - **VSync**: Vertical synchronization to eliminate tearing
 
-### 🎨 Image Processing
+### Image Processing
 - **Real-Time**: Adjustments applied instantly through a constant buffer
 - **Sharpness**: 0.0 to 1.0 - Unsharp mask filter
 - **Contrast**: 0.5 to 2.0 - Contrast adjustment
@@ -48,21 +48,21 @@
 - **Saturation**: 0.0 to 2.0 - Color intensity adjustment
 - **Toggle On/Off**: Disable processing for comparison
 
-### 🖼️ Interface
+### Interface
 - **Qt 6**: Modern and responsive graphical interface
 - **Floating Panels**: Device list and resizable metrics
 - **Full-Screen Mode**: F11 to toggle, ESC to exit
 - **Real-Time Metrics**: FPS, resolution, video format
 - **View Menu**: Show/hide panels individually
 
-### 📊 Diagnostics
+### Diagnostics
 - **Structured Logging**: spdlog with log levels
 - **Visual Metrics**: Real-time metrics dashboard
 - **Persistent Logs**: Saved in `%APPDATA%/CapturaCore/logs/`
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 software_captura_consoles_v2/
@@ -159,7 +159,7 @@ software_captura_consoles_v2/
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ### High-Level Vision
 
@@ -179,12 +179,12 @@ UI --> PIPELINE
 
 PIPELINE --> RENDER[RENDER<br/>- D3D11Renderer<br/>- GPU Selection<br/>- Shaders]
 
-style APP fill:#e1f5ff
-style UI fill:#fff4e1
-style CORE fill:#e8f5e9
-style CAPTURE fill:#f3e5f5
-style PIPELINE fill:#ffe0b2
-style RENDER fill:#ffcdd2
+style APP fill:#1f2937,stroke:#93c5fd,stroke-width:2px,color:#f9fafb
+style UI fill:#0f172a,stroke:#60a5fa,stroke-width:2px,color:#f9fafb
+style CORE fill:#052e16,stroke:#4ade80,stroke-width:2px,color:#ecfdf5
+style CAPTURE fill:#3b0764,stroke:#c084fc,stroke-width:2px,color:#f5f3ff
+style PIPELINE fill:#3f2a00,stroke:#f59e0b,stroke-width:2px,color:#fffbeb
+style RENDER fill:#4c0519,stroke:#fb7185,stroke-width:2px,color:#fff1f2
 ```
 
 ### Layers
@@ -223,7 +223,7 @@ style RENDER fill:#ffcdd2
 
 ---
 
-## 🔧 Build and Run
+## Build and Run
 
 ### Prerequisites
 
@@ -250,7 +250,7 @@ For detailed instructions, see [COMO_COMPILAR.md](COMO_COMPILAR.md).
 
 ---
 
-## 📚 Detailed Documentation
+## Detailed Documentation
 
 The complete documentation is organized into multiple files:
 
@@ -264,7 +264,7 @@ The complete documentation is organized into multiple files:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Core Technologies
 
@@ -296,51 +296,51 @@ The complete documentation is organized into multiple files:
 
 ---
 
-## 🚀 Features
+## Features
 
 ### Capture
-- ✅ Automatic device enumeration
-- ✅ Automatic selection of the best format (resolution × FPS)
-- ✅ Support for multiple pixel formats
-- ✅ Optimized DirectShow pipeline
+- Automatic device enumeration
+- Automatic selection of the best format (resolution x FPS)
+- Support for multiple pixel formats
+- Optimized DirectShow pipeline
 
 ### Rendering
-- ✅ Direct3D 11 with dedicated GPU
-- ✅ 16x anisotropic filter
-- ✅ VSync to eliminate tearing
-- ✅ Dynamic resizing
+- Direct3D 11 with dedicated GPU
+- 16x anisotropic filter
+- VSync to eliminate tearing
+- Dynamic resizing
 
 ### Image Processing
-- ✅ Sharpness (Unsharp mask)
-- ✅ Contrast
-- ✅ Brightness
-- ✅ Saturation
-- ✅ Real-time toggle on/off
+- Sharpness (Unsharp mask)
+- Contrast
+- Brightness
+- Saturation
+- Real-time toggle on/off
 
 ### Interface
-- ✅ Device list with icons
-- ✅ Real-time preview
-- ✅ Metrics (FPS, resolution, format)
-- ✅ Full-screen mode (F11/ESC)
-- ✅ Settings dialog
-- ✅ Resizable floating panels
+- Device list with icons
+- Real-time preview
+- Metrics (FPS, resolution, format)
+- Full-screen mode (F11/ESC)
+- Settings dialog
+- Resizable floating panels
 
 ### Diagnostics
-- ✅ Multi-level logging (Debug/Info/Warning/Error)
-- ✅ Persistent logs in file
-- ✅ Real-time visual metrics
-- ✅ GPU and VRAM detection
+- Multi-level logging (Debug/Info/Warning/Error)
+- Persistent logs in file
+- Real-time visual metrics
+- GPU and VRAM detection
 
 ---
 
-## 📖 How to Use
+## How to Use
 
 ### 1. Start Capture
 
 1. Connect a capture device (webcam, capture card)
 2. Run `CapturaCore.exe`
 3. Select the device from the list on the left
-4. Click "Start Capture" (▶️) or press `Ctrl+P`
+4. Click "Start Capture" or press `Ctrl+P`
 
 ### 2. Adjust the Image
 
@@ -370,18 +370,18 @@ The complete documentation is organized into multiple files:
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Device does not appear in the list
 - Check whether the device is connected
-- Click "Refresh Devices" (🔄) or press `Ctrl+R`
+- Click "Refresh Devices" or press `Ctrl+R`
 - Check Windows Device Manager
 
 ### Image upside down / inverted colors
-- ✅ Automatically corrected (flipped texcoords + BGRA format)
+- Automatically corrected (flipped texcoords + BGRA format)
 
 ### Low performance
-- ✅ Dedicated GPU selected automatically
+- Dedicated GPU selected automatically
 - Check for updated video drivers
 - Reduce the device resolution/FPS
 
@@ -392,7 +392,7 @@ The complete documentation is organized into multiple files:
 
 ---
 
-## 🔄 Next Steps (Roadmap)
+## Next Steps (Roadmap)
 
 ### Short Term
 - [ ] Save settings to JSON file
@@ -411,7 +411,7 @@ The complete documentation is organized into multiple files:
 
 ---
 
-## 👨‍💻 Development
+## Development
 
 ### Code Structure
 
@@ -435,13 +435,13 @@ The complete documentation is organized into multiple files:
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 To contribute to the project:
 
@@ -453,7 +453,7 @@ To contribute to the project:
 
 ---
 
-## 📞 Support
+## Support
 
 For questions or problems:
 - See the documentation in `docs/`
@@ -461,4 +461,4 @@ For questions or problems:
 
 ---
 
-**Developed with C++20, DirectShow, Direct3D 11, and Qt 6** 🚀
+**Developed with C++20, DirectShow, Direct3D 11, and Qt 6**

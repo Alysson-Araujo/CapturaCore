@@ -1,6 +1,6 @@
 # CapturaCore Architecture
 
-## 📋 Index
+## Index
 
 - [Architectural Overview](#architectural-overview)
 - [System Layers](#system-layers)
@@ -13,7 +13,7 @@
 
 ---
 
-## 🏗️ Architectural Overview
+## Architectural Overview
 
 CapturaCore uses a layered architecture with clear separation between UI, capture, pipeline, and rendering responsibilities.
 
@@ -73,11 +73,19 @@ UI --> SUPPORT
 CORE --> SUPPORT
 CAPTURE --> SUPPORT
 RENDER --> SUPPORT
+
+style APP fill:#111827,stroke:#93c5fd,stroke-width:2px,color:#f9fafb
+style UI fill:#0f172a,stroke:#60a5fa,stroke-width:2px,color:#f9fafb
+style CORE fill:#052e16,stroke:#4ade80,stroke-width:2px,color:#ecfdf5
+style CAPTURE fill:#3b0764,stroke:#c084fc,stroke-width:2px,color:#f5f3ff
+style PIPELINE fill:#3f2a00,stroke:#f59e0b,stroke-width:2px,color:#fffbeb
+style RENDER fill:#4c0519,stroke:#fb7185,stroke-width:2px,color:#fff1f2
+style SUPPORT fill:#1f2937,stroke:#94a3b8,stroke-width:2px,color:#f8fafc
 ```
 
 ---
 
-## 📚 System Layers
+## System Layers
 
 ### 1. Application Layer
 
@@ -120,7 +128,7 @@ RENDER --> SUPPORT
 
 ---
 
-## 🎯 Design Patterns
+## Design Patterns
 
 ### Result Pattern
 
@@ -143,7 +151,7 @@ RENDER --> SUPPORT
 
 ---
 
-## 🔄 Startup Flow
+## Startup Flow
 
 ```mermaid
 flowchart TD
@@ -167,7 +175,7 @@ Typical startup sequence:
 
 ---
 
-## 📦 Memory Management
+## Memory Management
 
 - `ComPtr` owns DirectShow and D3D11 COM resources.
 - `unique_ptr` owns long-lived single-owner objects such as the capture graph and renderer.
@@ -185,7 +193,7 @@ Ownership summary:
 
 ---
 
-## ❌ Error Handling
+## Error Handling
 
 - Low-level modules return `Result<T>`.
 - Errors carry both technical details and user-facing context.
@@ -200,7 +208,7 @@ Example flow:
 
 ---
 
-## 🧵 Threading Model
+## Threading Model
 
 There are two relevant execution contexts:
 
@@ -222,7 +230,7 @@ Threading rules:
 
 ---
 
-## 🔗 Module Dependencies
+## Module Dependencies
 
 ```mermaid
 graph LR
